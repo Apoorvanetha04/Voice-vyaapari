@@ -1,0 +1,6 @@
+{
+  "name": "Voice Vyapari",
+  "description": "AI-powered multilingual voice business assistant for Indian cloud kitchens and small businesses in Telugu, Hindi, and English.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
